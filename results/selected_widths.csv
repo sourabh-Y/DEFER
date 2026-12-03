@@ -1,0 +1,19 @@
+Dataset,Encoder,Method,Width,Other,Width grid
+QA,bert-base-uncased,Deterministic,64,p=0.1,64 128 256 512 1024
+QA,bert-base-uncased,MC dropout,64,p=0.3,64 128 256 512 1024
+QA,bert-base-uncased,Variational (DEFER),512,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024
+dialogue,bert-base-uncased,Deterministic,3072,p=0.1,64 128 256 512 1024 2048 3072
+dialogue,bert-base-uncased,MC dropout,2048,p=0.1,64 128 256 512 1024 2048 3072
+dialogue,bert-base-uncased,Variational (DEFER),2048,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024 2048 3072
+factchd,bert-base-uncased,Deterministic,128,p=0.1,64 128 256 512 1024
+factchd,bert-base-uncased,MC dropout,256,p=0.3,64 128 256 512 1024
+factchd,bert-base-uncased,Variational (DEFER),256,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024
+general,deberta-v3-base,Deterministic,2048,p=0.1,64 128 256 512 1024 2048 3072
+general,deberta-v3-base,MC dropout,2048,p=0.3,64 128 256 512 1024 2048 3072
+general,deberta-v3-base,Variational (DEFER),2048,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024 2048 3072
+summ,roberta-base,Deterministic,3072,p=0.1,64 128 256 512 1024 2048 3072
+summ,roberta-base,MC dropout,3072,p=0.1,64 128 256 512 1024 2048 3072
+summ,roberta-base,Variational (DEFER),2048,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024 2048 3072
+wikihades,deberta-v3-base,Deterministic,128,p=0.1,64 128 256 512 1024
+wikihades,deberta-v3-base,MC dropout,512,p=0.3,64 128 256 512 1024
+wikihades,deberta-v3-base,Variational (DEFER),128,"kl_scale=0.01, init_logvar=-10.0",64 128 256 512 1024

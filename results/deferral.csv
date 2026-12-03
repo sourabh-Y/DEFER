@@ -1,0 +1,31 @@
+Dataset,Method,Base rate (\%),Halluc. in deferred (\%),Enrichment ($\times$)
+QA,Deterministic,50.1,36.0 $\pm$ 4.5,0.72 $\pm$ 0.09
+QA,Det. + TS,50.1,36.0 $\pm$ 4.5,0.72 $\pm$ 0.09
+QA,MC dropout,50.1,36.5 $\pm$ 3.5,0.73 $\pm$ 0.07
+QA,Deep ensemble,50.1,37.3 $\pm$ 1.9,0.75 $\pm$ 0.04
+QA,Variational (DEFER),50.1,45.2 $\pm$ 6.4,0.90 $\pm$ 0.13
+dialogue,Deterministic,50.1,48.4 $\pm$ 4.5,0.97 $\pm$ 0.09
+dialogue,Det. + TS,50.1,48.4 $\pm$ 4.5,0.97 $\pm$ 0.09
+dialogue,MC dropout,50.1,50.4 $\pm$ 5.8,1.01 $\pm$ 0.11
+dialogue,Deep ensemble,50.1,51.7 $\pm$ 2.8,1.03 $\pm$ 0.06
+dialogue,Variational (DEFER),50.1,48.6 $\pm$ 2.8,0.97 $\pm$ 0.06
+factchd,Deterministic,48.2,50.7 $\pm$ 1.2,1.05 $\pm$ 0.03
+factchd,Det. + TS,48.2,50.7 $\pm$ 1.2,1.05 $\pm$ 0.03
+factchd,MC dropout,48.2,51.2 $\pm$ 1.7,1.06 $\pm$ 0.03
+factchd,Deep ensemble,48.2,51.1 $\pm$ 0.5,1.06 $\pm$ 0.01
+factchd,Variational (DEFER),48.2,51.2 $\pm$ 1.3,1.06 $\pm$ 0.03
+general,Deterministic,18.0,31.0 $\pm$ 3.5,1.72 $\pm$ 0.20
+general,Det. + TS,18.0,31.0 $\pm$ 3.5,1.72 $\pm$ 0.20
+general,MC dropout,18.0,32.6 $\pm$ 3.6,1.81 $\pm$ 0.20
+general,Deep ensemble,18.0,31.7 $\pm$ 3.2,1.76 $\pm$ 0.18
+general,Variational (DEFER),18.0,31.8 $\pm$ 1.9,1.77 $\pm$ 0.11
+summ,Deterministic,50.1,46.0 $\pm$ 4.1,0.92 $\pm$ 0.08
+summ,Det. + TS,50.1,46.0 $\pm$ 4.1,0.92 $\pm$ 0.08
+summ,MC dropout,50.1,43.6 $\pm$ 6.7,0.87 $\pm$ 0.13
+summ,Deep ensemble,50.1,43.3 $\pm$ 1.9,0.86 $\pm$ 0.04
+summ,Variational (DEFER),50.1,45.0 $\pm$ 5.5,0.90 $\pm$ 0.11
+wikihades,Deterministic,48.7,47.2 $\pm$ 4.0,0.97 $\pm$ 0.08
+wikihades,Det. + TS,48.7,47.2 $\pm$ 4.0,0.97 $\pm$ 0.08
+wikihades,MC dropout,48.7,46.0 $\pm$ 2.8,0.94 $\pm$ 0.06
+wikihades,Deep ensemble,48.7,47.7 $\pm$ 1.5,0.98 $\pm$ 0.03
+wikihades,Variational (DEFER),48.7,46.7 $\pm$ 4.3,0.96 $\pm$ 0.09

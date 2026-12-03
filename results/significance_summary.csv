@@ -1,0 +1,18 @@
+comparison,datasets,A significantly better,A significantly worse,no significant difference
+mcd: confidence vs variance,6,5,0,1
+mcd: variance vs mutual inf.,6,6,0,0
+ens: confidence vs variance,6,5,0,1
+ens: variance vs mutual inf.,6,6,0,0
+bayes: confidence vs variance,6,2,0,4
+bayes: variance vs mutual inf.,6,4,0,2
+mcd vs det: acc,6,0,0,6
+mcd vs det: eaurc_msp,6,2,0,4
+mcd vs det: ece,6,1,0,5
+ens vs det: acc,6,1,0,5
+ens vs det: eaurc_msp,6,1,0,5
+ens vs det: ece,6,1,0,5
+bayes vs det: acc,6,0,0,6
+bayes vs det: eaurc_msp,6,0,1,5
+bayes vs det: ece,6,0,0,6
+det_ts vs det: ece,6,2,0,4
+det_ts vs det: nll,6,2,0,4

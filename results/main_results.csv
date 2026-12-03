@@ -1,0 +1,31 @@
+Dataset,Method,Acc. (\%),F1 (\%),Bal. acc. (\%),ECE (\%),E-AURC ($\times$100),Err. AUROC,Score
+QA,Deterministic,96.6 $\pm$ 0.1,96.5 $\pm$ 0.1,96.6 $\pm$ 0.1,2.0 $\pm$ 0.4,1.02 $\pm$ 0.14,0.799 $\pm$ 0.023,Confidence
+QA,Det. + TS,96.6 $\pm$ 0.1,96.5 $\pm$ 0.1,96.6 $\pm$ 0.1,2.0 $\pm$ 0.3,1.02 $\pm$ 0.14,0.799 $\pm$ 0.023,Confidence
+QA,MC dropout,96.8 $\pm$ 0.2,96.7 $\pm$ 0.2,96.8 $\pm$ 0.2,1.8 $\pm$ 0.7,1.01 $\pm$ 0.21,0.783 $\pm$ 0.030,Variance
+QA,Deep ensemble,96.7 $\pm$ 0.1,96.6 $\pm$ 0.1,96.7 $\pm$ 0.1,1.7 $\pm$ 0.2,1.06 $\pm$ 0.16,0.785 $\pm$ 0.030,Variance
+QA,Variational (DEFER),96.5 $\pm$ 0.2,96.5 $\pm$ 0.1,96.5 $\pm$ 0.2,1.8 $\pm$ 0.3,1.11 $\pm$ 0.16,0.804 $\pm$ 0.025,Variance
+dialogue,Deterministic,75.1 $\pm$ 0.7,74.7 $\pm$ 0.7,75.1 $\pm$ 0.7,3.5 $\pm$ 0.6,9.71 $\pm$ 0.20,0.702 $\pm$ 0.007,Confidence
+dialogue,Det. + TS,75.1 $\pm$ 0.7,74.7 $\pm$ 0.7,75.1 $\pm$ 0.7,3.9 $\pm$ 0.6,9.71 $\pm$ 0.20,0.702 $\pm$ 0.007,Confidence
+dialogue,MC dropout,74.8 $\pm$ 0.8,74.1 $\pm$ 0.7,74.8 $\pm$ 0.8,3.8 $\pm$ 0.9,10.60 $\pm$ 0.35,0.678 $\pm$ 0.013,Variance
+dialogue,Deep ensemble,75.9 $\pm$ 0.4,75.0 $\pm$ 0.5,75.9 $\pm$ 0.4,3.8 $\pm$ 0.8,12.41 $\pm$ 1.15,0.642 $\pm$ 0.026,Variance
+dialogue,Variational (DEFER),75.4 $\pm$ 0.9,75.1 $\pm$ 0.7,75.4 $\pm$ 0.9,3.2 $\pm$ 0.4,9.92 $\pm$ 0.20,0.688 $\pm$ 0.015,Variance
+factchd,Deterministic,65.9 $\pm$ 0.3,65.7 $\pm$ 0.6,66.0 $\pm$ 0.3,6.6 $\pm$ 0.7,15.07 $\pm$ 0.13,0.663 $\pm$ 0.003,Confidence
+factchd,Det. + TS,65.9 $\pm$ 0.3,65.7 $\pm$ 0.6,66.0 $\pm$ 0.3,4.4 $\pm$ 0.4,15.07 $\pm$ 0.13,0.663 $\pm$ 0.003,Confidence
+factchd,MC dropout,66.3 $\pm$ 0.3,65.4 $\pm$ 1.5,66.3 $\pm$ 0.4,5.6 $\pm$ 0.4,17.50 $\pm$ 0.32,0.606 $\pm$ 0.007,Variance
+factchd,Deep ensemble,66.5 $\pm$ 0.2,65.9 $\pm$ 1.0,66.5 $\pm$ 0.3,4.9 $\pm$ 0.5,18.32 $\pm$ 0.82,0.595 $\pm$ 0.018,Variance
+factchd,Variational (DEFER),66.0 $\pm$ 0.7,64.9 $\pm$ 1.5,66.0 $\pm$ 0.7,6.6 $\pm$ 0.8,16.73 $\pm$ 0.88,0.625 $\pm$ 0.016,Variance
+general,Deterministic,79.9 $\pm$ 2.1,32.4 $\pm$ 5.8,59.6 $\pm$ 2.9,13.0 $\pm$ 5.5,8.44 $\pm$ 1.38,0.709 $\pm$ 0.018,Confidence
+general,Det. + TS,79.9 $\pm$ 2.1,32.4 $\pm$ 5.8,59.6 $\pm$ 2.9,7.1 $\pm$ 4.5,8.44 $\pm$ 1.38,0.709 $\pm$ 0.018,Confidence
+general,MC dropout,79.9 $\pm$ 2.0,30.5 $\pm$ 5.4,58.6 $\pm$ 2.4,12.6 $\pm$ 5.4,10.67 $\pm$ 2.13,0.646 $\pm$ 0.025,Variance
+general,Deep ensemble,80.6 $\pm$ 1.1,37.2 $\pm$ 4.2,61.7 $\pm$ 2.2,13.9 $\pm$ 1.1,16.43 $\pm$ 1.96,0.555 $\pm$ 0.026,Variance
+general,Variational (DEFER),80.4 $\pm$ 0.8,34.6 $\pm$ 6.4,60.6 $\pm$ 3.3,12.7 $\pm$ 1.8,9.13 $\pm$ 0.89,0.676 $\pm$ 0.026,Variance
+summ,Deterministic,94.0 $\pm$ 0.1,94.0 $\pm$ 0.1,94.0 $\pm$ 0.1,2.3 $\pm$ 0.6,0.63 $\pm$ 0.07,0.909 $\pm$ 0.010,Confidence
+summ,Det. + TS,94.0 $\pm$ 0.1,94.0 $\pm$ 0.1,94.0 $\pm$ 0.1,1.9 $\pm$ 0.5,0.63 $\pm$ 0.07,0.909 $\pm$ 0.010,Confidence
+summ,MC dropout,93.9 $\pm$ 0.5,93.9 $\pm$ 0.4,93.9 $\pm$ 0.5,2.5 $\pm$ 0.7,0.65 $\pm$ 0.06,0.908 $\pm$ 0.010,Variance
+summ,Deep ensemble,94.0 $\pm$ 0.2,94.0 $\pm$ 0.1,94.0 $\pm$ 0.2,2.9 $\pm$ 0.2,0.97 $\pm$ 0.35,0.865 $\pm$ 0.040,Variance
+summ,Variational (DEFER),93.7 $\pm$ 0.3,93.7 $\pm$ 0.3,93.7 $\pm$ 0.3,2.7 $\pm$ 0.2,0.73 $\pm$ 0.09,0.900 $\pm$ 0.008,Variance
+wikihades,Deterministic,75.6 $\pm$ 0.5,73.7 $\pm$ 0.4,75.5 $\pm$ 0.4,3.8 $\pm$ 0.7,9.42 $\pm$ 0.31,0.716 $\pm$ 0.011,Confidence
+wikihades,Det. + TS,75.6 $\pm$ 0.5,73.7 $\pm$ 0.4,75.5 $\pm$ 0.4,3.7 $\pm$ 0.7,9.42 $\pm$ 0.31,0.716 $\pm$ 0.011,Confidence
+wikihades,MC dropout,75.7 $\pm$ 0.7,74.1 $\pm$ 0.9,75.6 $\pm$ 0.7,3.9 $\pm$ 1.1,10.28 $\pm$ 0.92,0.688 $\pm$ 0.031,Variance
+wikihades,Deep ensemble,75.5 $\pm$ 0.2,73.6 $\pm$ 0.3,75.4 $\pm$ 0.2,3.1 $\pm$ 0.4,11.76 $\pm$ 0.46,0.653 $\pm$ 0.011,Variance
+wikihades,Variational (DEFER),75.8 $\pm$ 0.3,74.1 $\pm$ 0.8,75.7 $\pm$ 0.3,4.0 $\pm$ 1.0,10.11 $\pm$ 0.48,0.694 $\pm$ 0.015,Variance
