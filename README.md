@@ -1,4 +1,4 @@
-# DEFER: Detection with Encoder Features and Epistemic Rejection
+# DEFER: A Framework for Uncertainty-Based Selective Hallucination Detection
 
 Code and results for the paper **"DEFER: A Framework for Uncertainty-Based Selective Hallucination Detection"**.
 
