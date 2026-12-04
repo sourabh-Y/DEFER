@@ -1,0 +1,16 @@
+{
+ "maha_ood_auroc": 0.998021,
+ "maha_mean_in": 799.2769105048632,
+ "maha_mean_shift": 4225.310097992071,
+ "knn_ood_auroc": 0.996004,
+ "knn_mean_in": 0.31828105449676514,
+ "knn_mean_shift": 0.5047109127044678,
+ "gambler_acc": 0.7070000000000001,
+ "gambler_acc_std": 0.010488088481701525,
+ "gambler_ood_auroc": 0.42205950000000003,
+ "gambler_ood_auroc_std": 0.03996655464260087,
+ "gambler_mean_in": 0.5846334159374237,
+ "gambler_mean_in_std": 0.08778638728709702,
+ "gambler_mean_shift": 0.5153754889965058,
+ "gambler_mean_shift_std": 0.07663267939882523
+}

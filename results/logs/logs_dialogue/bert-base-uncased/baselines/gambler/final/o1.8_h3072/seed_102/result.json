@@ -1,0 +1,8 @@
+{
+ "o": 1.8,
+ "width": 3072,
+ "seed": 102,
+ "val_aurc": 0.15273411666703313,
+ "train_time_s": 39.42847561836243,
+ "fingerprint": "66cde24daebd"
+}

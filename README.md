@@ -28,6 +28,7 @@ DEFER/
 │   ├── make_tables.py      # builds the result tables (CSV + LaTeX)
 │   ├── make_figures.py     # builds the accuracy-rejection curves
 │   ├── check_props.py      # numerical checks of Propositions 1-3
+│   ├── baselines.py        # Mahalanobis, kNN and Deep Gamblers baselines
 │   ├── wikihades.ipynb     # one notebook per setting: feature extraction + run_all()
 │   ├── factchd.ipynb
 │   ├── dialogues.ipynb
@@ -41,6 +42,8 @@ DEFER/
 │   ├── selected_widths.csv     # hyperparameters selected on validation NLL
 │   ├── significance.csv        # all paired-bootstrap tests
 │   ├── significance_summary.csv
+│   ├── baselines_summary.csv       # E-AURC, accuracy, enrichment of the baselines
+│   ├── baseline_significance.csv   # tests against the deterministic confidence
 │   ├── width_sweeps/           # validation NLL per width (Dialogue, Summarization)
 │   ├── shift/                  # cross-domain results
 │   ├── figs/rejection_curves.pdf
@@ -112,6 +115,15 @@ shift_eval("runs/dialogue/bert-base-uncased", X_qa_test, y_qa_test, target_name=
 python codes/significance.py     # paired bootstrap, 1000 resamples, Holm correction
 python codes/make_tables.py
 python codes/make_figures.py
+```
+
+**Baselines (after `run_all` for each setting).**
+
+```python
+from baselines import run_baselines, shift_baselines, collect
+run_baselines(cfg, (train_embeds, train_labels), (val_embeds, val_labels), (test_embeds, test_labels))
+shift_baselines("runs/qa/bert-base-uncased", X_dialogue_test, y_dialogue_test, target_name="dialogue")
+collect()
 ```
 
 **4. Numerical check of the analytical results (optional).**
