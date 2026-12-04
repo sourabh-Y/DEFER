@@ -35,7 +35,7 @@ DEFER/
 │   ├── QA.ipynb
 │   └── summ.ipynb
 ├── results/
-│   ├── main_results.csv        # accuracy, F1, balanced accuracy, ECE, E-AURC, error AUROC
+│   ├── main_results.csv        # accuracy, F1, ECE, E-AURC (plus balanced accuracy and error AUROC)
 │   ├── score_comparison.csv    # E-AURC of each score per decision stage
 │   ├── deferral.csv            # enrichment of hallucinations among deferred inputs
 │   ├── selected_widths.csv     # hyperparameters selected on validation NLL
@@ -43,7 +43,14 @@ DEFER/
 │   ├── significance_summary.csv
 │   ├── width_sweeps/           # validation NLL per width (Dialogue, Summarization)
 │   ├── shift/                  # cross-domain results
-│   └── figs/rejection_curves.pdf
+│   ├── figs/rejection_curves.pdf
+│   └── logs/                   # full run outputs per setting (see "Logs" below)
+│       ├── logs_wikihades/
+│       ├── logs_factchd/
+│       ├── logs_dialogue/
+│       ├── logs_general/
+│       ├── logs_qa/
+│       └── logs_summ/
 ├── requirements.txt
 ├── LICENSE
 └── README.md
@@ -113,13 +120,29 @@ python codes/make_figures.py
 python codes/check_props.py
 ```
 
+## Logs
+
+`results/logs/logs_<setting>/` contains the complete output of `run_all` for each setting, with the same structure as `runs/<dataset>/<encoder>/` (model weights are omitted):
+
+| File | Content |
+|---|---|
+| `log.txt` | full training and selection log |
+| `run_info.json` | configuration, environment, and data fingerprint |
+| `tuning_summary.csv`, `width_sweep_val.csv` | validation NLL of every configuration and width |
+| `selected_configs.json` | hyperparameters selected for each decision stage |
+| `final_summary_test.csv`, `final_all_metrics_test.csv` | test metrics per decision stage and seed |
+| `final_rejection_curves.csv` | accuracy at each rejection rate |
+| `final/<method>/<config>/seed_<s>/history.json` | per-epoch training history, including the weight standard deviations of the variational classifier |
+| `final/<method>/<config>/seed_<s>/pred.npz` | test predictions, from which all tables can be recomputed |
+| `shift/` (QA and Dialogue only) | cross-domain results |
+
 ## Main findings
 
 - The decision stage has almost no effect on accuracy: within each setting, all five stages lie within 1.1 points.
 - The confidence of the averaged prediction ranks errors at least as well as the variance, and the variance better than mutual information, for every stochastic decision stage.
 - Validation selection drives the variational classifier to a near-deterministic solution.
 - Deferral removes errors rather than hallucinations on balanced data; on imbalanced data, the deferred inputs are about 1.7–1.8 times richer in hallucinations.
-- Under a severe domain shift, every decision stage becomes confidently wrong, and no score detects the shifted inputs.
+- Under a severe domain shift, every decision stage becomes confidently wrong, and uncertainty decreases rather than increases on the shifted inputs.
 
 ## Citation
 
