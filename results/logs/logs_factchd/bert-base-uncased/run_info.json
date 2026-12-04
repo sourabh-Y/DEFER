@@ -1,0 +1,95 @@
+{
+ "config": {
+  "dataset": "factchd",
+  "encoder": "bert-base-uncased",
+  "out_root": "runs",
+  "widths": [
+   64,
+   128,
+   256,
+   512,
+   1024
+  ],
+  "extra_widths": [
+   2048,
+   3072
+  ],
+  "extend_if_boundary": true,
+  "kl_scales": [
+   1.0,
+   0.1,
+   0.01
+  ],
+  "mcd_rates": [
+   0.1,
+   0.3
+  ],
+  "det_dropout": 0.1,
+  "tune_seeds": [
+   0,
+   1,
+   2
+  ],
+  "final_seeds": [
+   100,
+   101,
+   102,
+   103,
+   104
+  ],
+  "ens_size": 5,
+  "ens_groups": 3,
+  "lr": 0.0001,
+  "batch_size": 8,
+  "max_epochs": 20,
+  "patience": 3,
+  "T": 20,
+  "T_val": 5,
+  "class_weights": false,
+  "prior_std": 1.0,
+  "init_logvars": [
+   -10.0,
+   -6.0
+  ],
+  "rho_lr": 0.001,
+  "select_metric": "nll",
+  "save_models": true
+ },
+ "device": "cuda",
+ "gpu": "Tesla V100-PCIE-32GB",
+ "versions": {
+  "python": "3.9.21",
+  "torch": "2.5.1+cu124",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "transformers": "4.48.1",
+  "datasets": "3.6.0"
+ },
+ "data": {
+  "train": {
+   "n": 43675,
+   "pos_rate": 0.4829078420148827,
+   "dim": 768,
+   "md5_X": "347a5ea97129828c3843112a730da39e",
+   "md5_y": "efa3ebbc520e1d354cba848b30867cf4"
+  },
+  "val": {
+   "n": 7708,
+   "pos_rate": 0.48287493513233004,
+   "dim": 768,
+   "md5_X": "0bb35cb2e5099db1f6a676582c093436",
+   "md5_y": "2ce9fc3965207836b3b62639c4ed8b5b"
+  },
+  "test": {
+   "n": 6960,
+   "pos_rate": 0.48232758620689653,
+   "dim": 768,
+   "md5_X": "979d4d3bf029bd4055e960199e042154",
+   "md5_y": "55547c0ffe2393296249a49cb2752380"
+  }
+ },
+ "class_weights": null,
+ "started": "2026-12-02 11:32:57",
+ "fingerprint": "0e28dad85700"
+}

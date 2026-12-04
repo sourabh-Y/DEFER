@@ -1,0 +1,27 @@
+{
+ "select_metric": "nll",
+ "width_grid": [
+  64,
+  128,
+  256,
+  512,
+  1024,
+  2048,
+  3072
+ ],
+ "selected": {
+  "det": {
+   "width": 2048,
+   "p": 0.1
+  },
+  "mcd": {
+   "width": 2048,
+   "p": 0.3
+  },
+  "bayes": {
+   "width": 2048,
+   "kl_scale": 0.01,
+   "init_logvar": -10.0
+  }
+ }
+}

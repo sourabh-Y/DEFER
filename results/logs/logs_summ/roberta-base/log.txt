@@ -1,0 +1,239 @@
+2026-12-02 18:25:09 === summ / roberta-base on Tesla V100-PCIE-32GB | train 8000, val 1000, test 1000 ===
+2026-12-02 18:25:09 TUNE: widths [64, 128, 256, 512, 1024] -> 45 configs x 3 seeds
+2026-12-02 18:25:41 [tune] det   h64_p0.1       seed   0 | val nll 0.2730 acc 0.8990 | test acc 0.8980 aurc 0.0221 | 20 ep, 32s
+2026-12-02 18:26:08 [tune] det   h64_p0.1       seed   1 | val nll 0.2753 acc 0.9020 | test acc 0.8960 aurc 0.0222 | 20 ep, 27s
+2026-12-02 18:26:36 [tune] det   h64_p0.1       seed   2 | val nll 0.2765 acc 0.9040 | test acc 0.8970 aurc 0.0224 | 20 ep, 28s
+2026-12-02 18:27:06 [tune] mcd   h64_p0.1       seed   0 | val nll 0.2798 acc 0.9040 | test acc 0.8960 aurc 0.0253 | 20 ep, 29s
+2026-12-02 18:27:33 [tune] mcd   h64_p0.1       seed   1 | val nll 0.2811 acc 0.9020 | test acc 0.9000 aurc 0.0255 | 20 ep, 28s
+2026-12-02 18:28:01 [tune] mcd   h64_p0.1       seed   2 | val nll 0.2847 acc 0.8970 | test acc 0.8970 aurc 0.0258 | 20 ep, 28s
+2026-12-02 18:28:28 [tune] mcd   h64_p0.3       seed   0 | val nll 0.2905 acc 0.8900 | test acc 0.8930 aurc 0.0292 | 20 ep, 27s
+2026-12-02 18:28:56 [tune] mcd   h64_p0.3       seed   1 | val nll 0.2972 acc 0.8850 | test acc 0.8920 aurc 0.0313 | 20 ep, 27s
+2026-12-02 18:29:27 [tune] mcd   h64_p0.3       seed   2 | val nll 0.3022 acc 0.8860 | test acc 0.8910 aurc 0.0291 | 20 ep, 31s
+2026-12-02 18:31:00 [tune] bayes h64_kl1_lv-10  seed   0 | val nll 0.3798 acc 0.8660 | test acc 0.8720 aurc 0.0460 | 20 ep, 93s | sigma 0.5445
+2026-12-02 18:32:18 [tune] bayes h64_kl1_lv-10  seed   1 | val nll 0.3917 acc 0.8620 | test acc 0.8710 aurc 0.0419 | 19 ep, 78s | sigma 0.5308
+2026-12-02 18:33:41 [tune] bayes h64_kl1_lv-10  seed   2 | val nll 0.3962 acc 0.8650 | test acc 0.8770 aurc 0.0446 | 20 ep, 84s | sigma 0.5480
+2026-12-02 18:35:08 [tune] bayes h64_kl1_lv-6   seed   0 | val nll 0.5877 acc 0.7540 | test acc 0.7560 aurc 0.2114 | 20 ep, 86s | sigma 0.9542
+2026-12-02 18:36:49 [tune] bayes h64_kl1_lv-6   seed   1 | val nll 0.5895 acc 0.7500 | test acc 0.7380 aurc 0.1915 | 19 ep, 102s | sigma 0.9552
+2026-12-02 18:38:49 [tune] bayes h64_kl1_lv-6   seed   2 | val nll 0.5882 acc 0.7620 | test acc 0.7460 aurc 0.1663 | 20 ep, 120s | sigma 0.9660
+2026-12-02 18:40:48 [tune] bayes h64_kl0.1_lv-10 seed   0 | val nll 0.2719 acc 0.9000 | test acc 0.8970 aurc 0.0215 | 20 ep, 118s | sigma 0.0965
+2026-12-02 18:42:47 [tune] bayes h64_kl0.1_lv-10 seed   1 | val nll 0.2754 acc 0.9000 | test acc 0.8980 aurc 0.0201 | 20 ep, 119s | sigma 0.0977
+2026-12-02 18:44:23 [tune] bayes h64_kl0.1_lv-10 seed   2 | val nll 0.2755 acc 0.9010 | test acc 0.8960 aurc 0.0234 | 20 ep, 96s | sigma 0.0981
+2026-12-02 18:45:45 [tune] bayes h64_kl0.1_lv-6 seed   0 | val nll 0.3780 acc 0.8620 | test acc 0.8660 aurc 0.0472 | 20 ep, 82s | sigma 0.2079
+2026-12-02 18:47:24 [tune] bayes h64_kl0.1_lv-6 seed   1 | val nll 0.3852 acc 0.8540 | test acc 0.8630 aurc 0.0444 | 20 ep, 99s | sigma 0.2209
+2026-12-02 18:48:48 [tune] bayes h64_kl0.1_lv-6 seed   2 | val nll 0.4233 acc 0.8440 | test acc 0.8490 aurc 0.0589 | 20 ep, 83s | sigma 0.2227
+2026-12-02 18:50:07 [tune] bayes h64_kl0.01_lv-10 seed   0 | val nll 0.2648 acc 0.9070 | test acc 0.8980 aurc 0.0200 | 20 ep, 79s | sigma 0.0182
+2026-12-02 18:51:39 [tune] bayes h64_kl0.01_lv-10 seed   1 | val nll 0.2660 acc 0.9040 | test acc 0.8990 aurc 0.0195 | 20 ep, 92s | sigma 0.0191
+2026-12-02 18:53:19 [tune] bayes h64_kl0.01_lv-10 seed   2 | val nll 0.2669 acc 0.9060 | test acc 0.8970 aurc 0.0209 | 20 ep, 100s | sigma 0.0191
+2026-12-02 18:54:59 [tune] bayes h64_kl0.01_lv-6 seed   0 | val nll 0.3623 acc 0.8660 | test acc 0.8720 aurc 0.0402 | 20 ep, 100s | sigma 0.0652
+2026-12-02 18:56:40 [tune] bayes h64_kl0.01_lv-6 seed   1 | val nll 0.3659 acc 0.8650 | test acc 0.8670 aurc 0.0391 | 20 ep, 101s | sigma 0.0669
+2026-12-02 18:58:15 [tune] bayes h64_kl0.01_lv-6 seed   2 | val nll 0.3987 acc 0.8450 | test acc 0.8650 aurc 0.0448 | 20 ep, 94s | sigma 0.0669
+2026-12-02 18:58:46 [tune] det   h128_p0.1      seed   0 | val nll 0.2425 acc 0.9160 | test acc 0.9080 aurc 0.0175 | 20 ep, 31s
+2026-12-02 18:59:19 [tune] det   h128_p0.1      seed   1 | val nll 0.2443 acc 0.9140 | test acc 0.9110 aurc 0.0177 | 20 ep, 33s
+2026-12-02 18:59:52 [tune] det   h128_p0.1      seed   2 | val nll 0.2409 acc 0.9140 | test acc 0.9110 aurc 0.0171 | 20 ep, 33s
+2026-12-02 19:00:28 [tune] mcd   h128_p0.1      seed   0 | val nll 0.2490 acc 0.9140 | test acc 0.9060 aurc 0.0193 | 20 ep, 36s
+2026-12-02 19:01:12 [tune] mcd   h128_p0.1      seed   1 | val nll 0.2514 acc 0.9090 | test acc 0.9120 aurc 0.0185 | 20 ep, 43s
+2026-12-02 19:01:56 [tune] mcd   h128_p0.1      seed   2 | val nll 0.2475 acc 0.9080 | test acc 0.9070 aurc 0.0194 | 20 ep, 43s
+2026-12-02 19:02:39 [tune] mcd   h128_p0.3      seed   0 | val nll 0.2661 acc 0.9040 | test acc 0.8980 aurc 0.0237 | 20 ep, 43s
+2026-12-02 19:03:22 [tune] mcd   h128_p0.3      seed   1 | val nll 0.2640 acc 0.9050 | test acc 0.9040 aurc 0.0208 | 20 ep, 43s
+2026-12-02 19:04:06 [tune] mcd   h128_p0.3      seed   2 | val nll 0.2616 acc 0.9070 | test acc 0.9010 aurc 0.0208 | 20 ep, 43s
+2026-12-02 19:05:14 [tune] bayes h128_kl1_lv-10 seed   0 | val nll 0.3880 acc 0.8570 | test acc 0.8550 aurc 0.0524 | 11 ep, 68s | sigma 0.3736
+2026-12-02 19:06:34 [tune] bayes h128_kl1_lv-10 seed   1 | val nll 0.3816 acc 0.8610 | test acc 0.8660 aurc 0.0470 | 13 ep, 80s | sigma 0.4563
+2026-12-02 19:07:55 [tune] bayes h128_kl1_lv-10 seed   2 | val nll 0.3931 acc 0.8540 | test acc 0.8440 aurc 0.0548 | 13 ep, 81s | sigma 0.4567
+2026-12-02 19:08:57 [tune] bayes h128_kl1_lv-6  seed   0 | val nll 0.6312 acc 0.7320 | test acc 0.6380 aurc 0.3110 | 10 ep, 62s | sigma 0.8107
+2026-12-02 19:10:48 [tune] bayes h128_kl1_lv-6  seed   1 | val nll 0.6031 acc 0.7540 | test acc 0.7550 aurc 0.1975 | 18 ep, 111s | sigma 0.9753
+2026-12-02 19:12:28 [tune] bayes h128_kl1_lv-6  seed   2 | val nll 0.6024 acc 0.7450 | test acc 0.6780 aurc 0.2434 | 16 ep, 99s | sigma 0.9574
+2026-12-02 19:14:32 [tune] bayes h128_kl0.1_lv-10 seed   0 | val nll 0.2443 acc 0.9200 | test acc 0.9080 aurc 0.0174 | 20 ep, 124s | sigma 0.1265
+2026-12-02 19:16:37 [tune] bayes h128_kl0.1_lv-10 seed   1 | val nll 0.2473 acc 0.9150 | test acc 0.9060 aurc 0.0186 | 20 ep, 124s | sigma 0.1268
+2026-12-02 19:18:10 [tune] bayes h128_kl0.1_lv-10 seed   2 | val nll 0.2951 acc 0.8930 | test acc 0.8890 aurc 0.0248 | 15 ep, 93s | sigma 0.1019
+2026-12-02 19:20:13 [tune] bayes h128_kl0.1_lv-6 seed   0 | val nll 0.3585 acc 0.8720 | test acc 0.8770 aurc 0.0444 | 20 ep, 124s | sigma 0.2654
+2026-12-02 19:22:18 [tune] bayes h128_kl0.1_lv-6 seed   1 | val nll 0.3765 acc 0.8500 | test acc 0.8600 aurc 0.0462 | 20 ep, 124s | sigma 0.2892
+2026-12-02 19:24:21 [tune] bayes h128_kl0.1_lv-6 seed   2 | val nll 0.3601 acc 0.8630 | test acc 0.8690 aurc 0.0406 | 20 ep, 123s | sigma 0.2773
+2026-12-02 19:26:26 [tune] bayes h128_kl0.01_lv-10 seed   0 | val nll 0.2332 acc 0.9220 | test acc 0.9120 aurc 0.0164 | 20 ep, 124s | sigma 0.0229
+2026-12-02 19:28:30 [tune] bayes h128_kl0.01_lv-10 seed   1 | val nll 0.2390 acc 0.9170 | test acc 0.9110 aurc 0.0175 | 20 ep, 124s | sigma 0.0235
+2026-12-02 19:30:03 [tune] bayes h128_kl0.01_lv-10 seed   2 | val nll 0.2894 acc 0.8970 | test acc 0.8920 aurc 0.0238 | 15 ep, 93s | sigma 0.0206
+2026-12-02 19:32:07 [tune] bayes h128_kl0.01_lv-6 seed   0 | val nll 0.3364 acc 0.8710 | test acc 0.8770 aurc 0.0411 | 20 ep, 124s | sigma 0.0713
+2026-12-02 19:34:11 [tune] bayes h128_kl0.01_lv-6 seed   1 | val nll 0.3482 acc 0.8720 | test acc 0.8720 aurc 0.0357 | 20 ep, 124s | sigma 0.0735
+2026-12-02 19:36:15 [tune] bayes h128_kl0.01_lv-6 seed   2 | val nll 0.3380 acc 0.8720 | test acc 0.8750 aurc 0.0352 | 20 ep, 124s | sigma 0.0725
+2026-12-02 19:36:58 [tune] det   h256_p0.1      seed   0 | val nll 0.2115 acc 0.9340 | test acc 0.9170 aurc 0.0136 | 20 ep, 44s
+2026-12-02 19:37:42 [tune] det   h256_p0.1      seed   1 | val nll 0.2274 acc 0.9230 | test acc 0.9100 aurc 0.0157 | 20 ep, 43s
+2026-12-02 19:38:25 [tune] det   h256_p0.1      seed   2 | val nll 0.2144 acc 0.9220 | test acc 0.9180 aurc 0.0134 | 20 ep, 43s
+2026-12-02 19:39:09 [tune] mcd   h256_p0.1      seed   0 | val nll 0.2154 acc 0.9320 | test acc 0.9220 aurc 0.0163 | 20 ep, 44s
+2026-12-02 19:39:52 [tune] mcd   h256_p0.1      seed   1 | val nll 0.2337 acc 0.9260 | test acc 0.9110 aurc 0.0171 | 20 ep, 43s
+2026-12-02 19:40:35 [tune] mcd   h256_p0.1      seed   2 | val nll 0.2192 acc 0.9280 | test acc 0.9220 aurc 0.0141 | 20 ep, 43s
+2026-12-02 19:41:19 [tune] mcd   h256_p0.3      seed   0 | val nll 0.2318 acc 0.9220 | test acc 0.9140 aurc 0.0167 | 20 ep, 43s
+2026-12-02 19:42:02 [tune] mcd   h256_p0.3      seed   1 | val nll 0.2367 acc 0.9180 | test acc 0.9170 aurc 0.0170 | 20 ep, 43s
+2026-12-02 19:42:45 [tune] mcd   h256_p0.3      seed   2 | val nll 0.2322 acc 0.9230 | test acc 0.9100 aurc 0.0165 | 20 ep, 43s
+2026-12-02 19:44:00 [tune] bayes h256_kl1_lv-10 seed   0 | val nll 0.3671 acc 0.8730 | test acc 0.8740 aurc 0.0451 | 12 ep, 75s | sigma 0.5061
+2026-12-02 19:45:09 [tune] bayes h256_kl1_lv-10 seed   1 | val nll 0.3583 acc 0.8760 | test acc 0.8770 aurc 0.0370 | 11 ep, 69s | sigma 0.4509
+2026-12-02 19:46:01 [tune] bayes h256_kl1_lv-10 seed   2 | val nll 0.3650 acc 0.8680 | test acc 0.8790 aurc 0.0378 | 12 ep, 52s | sigma 0.5029
+2026-12-02 19:47:00 [tune] bayes h256_kl1_lv-6  seed   0 | val nll 0.6094 acc 0.7320 | test acc 0.7040 aurc 0.2280 | 15 ep, 59s | sigma 0.9560
+2026-12-02 19:47:56 [tune] bayes h256_kl1_lv-6  seed   1 | val nll 0.6123 acc 0.7240 | test acc 0.7070 aurc 0.2463 | 14 ep, 55s | sigma 0.9498
+2026-12-02 19:48:35 [tune] bayes h256_kl1_lv-6  seed   2 | val nll 0.6309 acc 0.7290 | test acc 0.5430 aurc 0.3517 | 10 ep, 40s | sigma 0.8508
+2026-12-02 19:49:54 [tune] bayes h256_kl0.1_lv-10 seed   0 | val nll 0.2499 acc 0.9160 | test acc 0.9150 aurc 0.0165 | 20 ep, 79s | sigma 0.1678
+2026-12-02 19:51:15 [tune] bayes h256_kl0.1_lv-10 seed   1 | val nll 0.2250 acc 0.9230 | test acc 0.9160 aurc 0.0145 | 20 ep, 81s | sigma 0.1670
+2026-12-02 19:52:34 [tune] bayes h256_kl0.1_lv-10 seed   2 | val nll 0.2303 acc 0.9320 | test acc 0.9140 aurc 0.0138 | 20 ep, 79s | sigma 0.1660
+2026-12-02 19:53:53 [tune] bayes h256_kl0.1_lv-6 seed   0 | val nll 0.3623 acc 0.8570 | test acc 0.8780 aurc 0.0379 | 20 ep, 79s | sigma 0.3247
+2026-12-02 19:55:13 [tune] bayes h256_kl0.1_lv-6 seed   1 | val nll 0.3733 acc 0.8470 | test acc 0.8660 aurc 0.0538 | 20 ep, 79s | sigma 0.3416
+2026-12-02 19:56:32 [tune] bayes h256_kl0.1_lv-6 seed   2 | val nll 0.3775 acc 0.8590 | test acc 0.8500 aurc 0.0446 | 20 ep, 79s | sigma 0.3379
+2026-12-02 19:57:51 [tune] bayes h256_kl0.01_lv-10 seed   0 | val nll 0.2129 acc 0.9350 | test acc 0.9230 aurc 0.0136 | 20 ep, 79s | sigma 0.0291
+2026-12-02 19:59:10 [tune] bayes h256_kl0.01_lv-10 seed   1 | val nll 0.2200 acc 0.9150 | test acc 0.9160 aurc 0.0143 | 20 ep, 79s | sigma 0.0291
+2026-12-02 20:00:29 [tune] bayes h256_kl0.01_lv-10 seed   2 | val nll 0.2084 acc 0.9320 | test acc 0.9220 aurc 0.0127 | 20 ep, 79s | sigma 0.0290
+2026-12-02 20:01:48 [tune] bayes h256_kl0.01_lv-6 seed   0 | val nll 0.3372 acc 0.8700 | test acc 0.8780 aurc 0.0314 | 20 ep, 79s | sigma 0.0778
+2026-12-02 20:03:07 [tune] bayes h256_kl0.01_lv-6 seed   1 | val nll 0.3498 acc 0.8590 | test acc 0.8700 aurc 0.0572 | 20 ep, 79s | sigma 0.0797
+2026-12-02 20:04:26 [tune] bayes h256_kl0.01_lv-6 seed   2 | val nll 0.3399 acc 0.8750 | test acc 0.8540 aurc 0.0358 | 20 ep, 79s | sigma 0.0793
+2026-12-02 20:04:51 [tune] det   h512_p0.1      seed   0 | val nll 0.1932 acc 0.9450 | test acc 0.9290 aurc 0.0115 | 20 ep, 25s
+2026-12-02 20:05:16 [tune] det   h512_p0.1      seed   1 | val nll 0.2060 acc 0.9270 | test acc 0.9240 aurc 0.0129 | 20 ep, 25s
+2026-12-02 20:05:40 [tune] det   h512_p0.1      seed   2 | val nll 0.2059 acc 0.9300 | test acc 0.9210 aurc 0.0128 | 19 ep, 23s
+2026-12-02 20:06:05 [tune] mcd   h512_p0.1      seed   0 | val nll 0.1988 acc 0.9320 | test acc 0.9270 aurc 0.0126 | 20 ep, 25s
+2026-12-02 20:06:30 [tune] mcd   h512_p0.1      seed   1 | val nll 0.2052 acc 0.9390 | test acc 0.9270 aurc 0.0127 | 20 ep, 25s
+2026-12-02 20:06:55 [tune] mcd   h512_p0.1      seed   2 | val nll 0.1957 acc 0.9390 | test acc 0.9280 aurc 0.0117 | 20 ep, 25s
+2026-12-02 20:07:20 [tune] mcd   h512_p0.3      seed   0 | val nll 0.2053 acc 0.9340 | test acc 0.9180 aurc 0.0149 | 20 ep, 25s
+2026-12-02 20:07:45 [tune] mcd   h512_p0.3      seed   1 | val nll 0.2221 acc 0.9290 | test acc 0.9200 aurc 0.0163 | 20 ep, 25s
+2026-12-02 20:08:10 [tune] mcd   h512_p0.3      seed   2 | val nll 0.2079 acc 0.9310 | test acc 0.9220 aurc 0.0130 | 20 ep, 25s
+2026-12-02 20:08:50 [tune] bayes h512_kl1_lv-10 seed   0 | val nll 0.3671 acc 0.8640 | test acc 0.8560 aurc 0.0453 | 10 ep, 39s | sigma 0.4642
+2026-12-02 20:09:29 [tune] bayes h512_kl1_lv-10 seed   1 | val nll 0.3431 acc 0.8740 | test acc 0.8810 aurc 0.0335 | 10 ep, 39s | sigma 0.4618
+2026-12-02 20:10:12 [tune] bayes h512_kl1_lv-10 seed   2 | val nll 0.3486 acc 0.8880 | test acc 0.8890 aurc 0.0320 | 11 ep, 43s | sigma 0.5360
+2026-12-02 20:10:52 [tune] bayes h512_kl1_lv-6  seed   0 | val nll 0.6431 acc 0.7130 | test acc 0.6890 aurc 0.3200 | 10 ep, 39s | sigma 0.8635
+2026-12-02 20:11:39 [tune] bayes h512_kl1_lv-6  seed   1 | val nll 0.6151 acc 0.7460 | test acc 0.7180 aurc 0.2455 | 12 ep, 47s | sigma 0.9202
+2026-12-02 20:12:26 [tune] bayes h512_kl1_lv-6  seed   2 | val nll 0.6220 acc 0.7030 | test acc 0.6880 aurc 0.2752 | 12 ep, 47s | sigma 0.9229
+2026-12-02 20:13:17 [tune] bayes h512_kl0.1_lv-10 seed   0 | val nll 0.2584 acc 0.9050 | test acc 0.9040 aurc 0.0205 | 13 ep, 51s | sigma 0.1561
+2026-12-02 20:14:35 [tune] bayes h512_kl0.1_lv-10 seed   1 | val nll 0.2459 acc 0.9040 | test acc 0.9190 aurc 0.0147 | 20 ep, 78s | sigma 0.2234
+2026-12-02 20:16:22 [tune] bayes h512_kl0.1_lv-10 seed   2 | val nll 0.2225 acc 0.9240 | test acc 0.9230 aurc 0.0136 | 20 ep, 107s | sigma 0.2232
+2026-12-02 20:17:56 [tune] bayes h512_kl0.1_lv-6 seed   0 | val nll 0.3740 acc 0.8550 | test acc 0.8710 aurc 0.0432 | 20 ep, 94s | sigma 0.3942
+2026-12-02 20:19:42 [tune] bayes h512_kl0.1_lv-6 seed   1 | val nll 0.3598 acc 0.8650 | test acc 0.8640 aurc 0.0423 | 20 ep, 106s | sigma 0.3875
+2026-12-02 20:21:39 [tune] bayes h512_kl0.1_lv-6 seed   2 | val nll 0.3736 acc 0.8610 | test acc 0.8730 aurc 0.0406 | 20 ep, 117s | sigma 0.3967
+2026-12-02 20:23:09 [tune] bayes h512_kl0.01_lv-10 seed   0 | val nll 0.1908 acc 0.9460 | test acc 0.9310 aurc 0.0111 | 20 ep, 89s | sigma 0.0375
+2026-12-02 20:25:21 [tune] bayes h512_kl0.01_lv-10 seed   1 | val nll 0.2072 acc 0.9360 | test acc 0.9200 aurc 0.0147 | 20 ep, 132s | sigma 0.0369
+2026-12-02 20:27:30 [tune] bayes h512_kl0.01_lv-10 seed   2 | val nll 0.1902 acc 0.9390 | test acc 0.9320 aurc 0.0109 | 20 ep, 130s | sigma 0.0371
+2026-12-02 20:29:31 [tune] bayes h512_kl0.01_lv-6 seed   0 | val nll 0.3245 acc 0.8730 | test acc 0.8820 aurc 0.0293 | 20 ep, 120s | sigma 0.0862
+2026-12-02 20:31:31 [tune] bayes h512_kl0.01_lv-6 seed   1 | val nll 0.3285 acc 0.8790 | test acc 0.8780 aurc 0.0330 | 20 ep, 120s | sigma 0.0852
+2026-12-02 20:33:31 [tune] bayes h512_kl0.01_lv-6 seed   2 | val nll 0.3353 acc 0.8790 | test acc 0.8810 aurc 0.0302 | 20 ep, 120s | sigma 0.0865
+2026-12-02 20:34:14 [tune] det   h1024_p0.1     seed   0 | val nll 0.1762 acc 0.9460 | test acc 0.9370 aurc 0.0097 | 20 ep, 43s
+2026-12-02 20:34:56 [tune] det   h1024_p0.1     seed   1 | val nll 0.1841 acc 0.9390 | test acc 0.9380 aurc 0.0102 | 20 ep, 42s
+2026-12-02 20:35:36 [tune] det   h1024_p0.1     seed   2 | val nll 0.1886 acc 0.9310 | test acc 0.9300 aurc 0.0109 | 19 ep, 40s
+2026-12-02 20:36:19 [tune] mcd   h1024_p0.1     seed   0 | val nll 0.1779 acc 0.9470 | test acc 0.9360 aurc 0.0099 | 20 ep, 42s
+2026-12-02 20:37:01 [tune] mcd   h1024_p0.1     seed   1 | val nll 0.1880 acc 0.9380 | test acc 0.9350 aurc 0.0100 | 20 ep, 42s
+2026-12-02 20:37:41 [tune] mcd   h1024_p0.1     seed   2 | val nll 0.1923 acc 0.9290 | test acc 0.9280 aurc 0.0115 | 19 ep, 40s
+2026-12-02 20:38:24 [tune] mcd   h1024_p0.3     seed   0 | val nll 0.1868 acc 0.9430 | test acc 0.9310 aurc 0.0112 | 20 ep, 42s
+2026-12-02 20:39:04 [tune] mcd   h1024_p0.3     seed   1 | val nll 0.2004 acc 0.9310 | test acc 0.9260 aurc 0.0127 | 19 ep, 40s
+2026-12-02 20:39:44 [tune] mcd   h1024_p0.3     seed   2 | val nll 0.2003 acc 0.9310 | test acc 0.9240 aurc 0.0126 | 19 ep, 40s
+2026-12-02 20:41:00 [tune] bayes h1024_kl1_lv-10 seed   0 | val nll 0.3285 acc 0.8890 | test acc 0.8890 aurc 0.0312 | 12 ep, 76s | sigma 0.6948
+2026-12-02 20:42:08 [tune] bayes h1024_kl1_lv-10 seed   1 | val nll 0.3319 acc 0.8830 | test acc 0.8880 aurc 0.0305 | 10 ep, 68s | sigma 0.5310
+2026-12-02 20:43:15 [tune] bayes h1024_kl1_lv-10 seed   2 | val nll 0.3217 acc 0.8920 | test acc 0.8910 aurc 0.0276 | 10 ep, 67s | sigma 0.5284
+2026-12-02 20:44:49 [tune] bayes h1024_kl1_lv-6 seed   0 | val nll 0.6186 acc 0.7120 | test acc 0.7260 aurc 0.2434 | 14 ep, 93s | sigma 0.9527
+2026-12-02 20:46:01 [tune] bayes h1024_kl1_lv-6 seed   1 | val nll 0.6382 acc 0.6130 | test acc 0.5640 aurc 0.3462 | 11 ep, 72s | sigma 0.8894
+2026-12-02 20:47:33 [tune] bayes h1024_kl1_lv-6 seed   2 | val nll 0.6258 acc 0.6660 | test acc 0.6660 aurc 0.2960 | 14 ep, 92s | sigma 0.9533
+2026-12-02 20:49:00 [tune] bayes h1024_kl0.1_lv-10 seed   0 | val nll 0.2368 acc 0.9180 | test acc 0.9110 aurc 0.0170 | 13 ep, 86s | sigma 0.2083
+2026-12-02 20:50:52 [tune] bayes h1024_kl0.1_lv-10 seed   1 | val nll 0.2159 acc 0.9310 | test acc 0.9230 aurc 0.0146 | 17 ep, 113s | sigma 0.2670
+2026-12-02 20:52:59 [tune] bayes h1024_kl0.1_lv-10 seed   2 | val nll 0.2117 acc 0.9350 | test acc 0.9210 aurc 0.0144 | 19 ep, 126s | sigma 0.2939
+2026-12-02 20:55:11 [tune] bayes h1024_kl0.1_lv-6 seed   0 | val nll 0.3728 acc 0.8530 | test acc 0.8600 aurc 0.0531 | 20 ep, 132s | sigma 0.4246
+2026-12-02 20:57:24 [tune] bayes h1024_kl0.1_lv-6 seed   1 | val nll 0.3771 acc 0.8550 | test acc 0.8760 aurc 0.0414 | 20 ep, 132s | sigma 0.4282
+2026-12-02 20:59:30 [tune] bayes h1024_kl0.1_lv-6 seed   2 | val nll 0.4131 acc 0.8400 | test acc 0.8190 aurc 0.0694 | 19 ep, 126s | sigma 0.4095
+2026-12-02 21:00:53 [tune] bayes h1024_kl0.01_lv-10 seed   0 | val nll 0.2229 acc 0.9200 | test acc 0.9120 aurc 0.0148 | 13 ep, 84s | sigma 0.0379
+2026-12-02 21:03:00 [tune] bayes h1024_kl0.01_lv-10 seed   1 | val nll 0.1897 acc 0.9390 | test acc 0.9270 aurc 0.0108 | 19 ep, 127s | sigma 0.0479
+2026-12-02 21:05:07 [tune] bayes h1024_kl0.01_lv-10 seed   2 | val nll 0.1902 acc 0.9410 | test acc 0.9290 aurc 0.0116 | 19 ep, 126s | sigma 0.0477
+2026-12-02 21:07:19 [tune] bayes h1024_kl0.01_lv-6 seed   0 | val nll 0.3352 acc 0.8690 | test acc 0.8730 aurc 0.0401 | 20 ep, 132s | sigma 0.0908
+2026-12-02 21:09:32 [tune] bayes h1024_kl0.01_lv-6 seed   1 | val nll 0.3269 acc 0.8750 | test acc 0.8780 aurc 0.0300 | 20 ep, 133s | sigma 0.0912
+2026-12-02 21:11:44 [tune] bayes h1024_kl0.01_lv-6 seed   2 | val nll 0.3636 acc 0.8530 | test acc 0.8380 aurc 0.0657 | 20 ep, 132s | sigma 0.0909
+2026-12-02 21:11:45 Best width at grid edge ({'det': 1024, 'mcd': 1024, 'bayes': 512}); extending grid with [2048, 3072]
+2026-12-02 21:11:45 TUNE: widths [64, 128, 256, 512, 1024, 2048, 3072] -> 63 configs x 3 seeds
+2026-12-02 21:12:17 [tune] det   h2048_p0.1     seed   0 | val nll 0.1999 acc 0.9290 | test acc 0.9250 aurc 0.0125 | 13 ep, 30s
+2026-12-02 21:13:03 [tune] det   h2048_p0.1     seed   1 | val nll 0.1729 acc 0.9450 | test acc 0.9400 aurc 0.0086 | 20 ep, 46s
+2026-12-02 21:13:47 [tune] det   h2048_p0.1     seed   2 | val nll 0.1752 acc 0.9410 | test acc 0.9370 aurc 0.0094 | 19 ep, 44s
+2026-12-02 21:14:20 [tune] mcd   h2048_p0.1     seed   0 | val nll 0.1947 acc 0.9300 | test acc 0.9230 aurc 0.0128 | 14 ep, 32s
+2026-12-02 21:15:07 [tune] mcd   h2048_p0.1     seed   1 | val nll 0.1741 acc 0.9490 | test acc 0.9440 aurc 0.0090 | 20 ep, 47s
+2026-12-02 21:15:51 [tune] mcd   h2048_p0.1     seed   2 | val nll 0.1758 acc 0.9460 | test acc 0.9400 aurc 0.0092 | 19 ep, 45s
+2026-12-02 21:16:34 [tune] mcd   h2048_p0.3     seed   0 | val nll 0.1875 acc 0.9440 | test acc 0.9300 aurc 0.0120 | 18 ep, 42s
+2026-12-02 21:17:19 [tune] mcd   h2048_p0.3     seed   1 | val nll 0.1838 acc 0.9470 | test acc 0.9370 aurc 0.0104 | 20 ep, 45s
+2026-12-02 21:18:03 [tune] mcd   h2048_p0.3     seed   2 | val nll 0.1840 acc 0.9350 | test acc 0.9310 aurc 0.0101 | 19 ep, 44s
+2026-12-02 21:19:10 [tune] bayes h2048_kl1_lv-10 seed   0 | val nll 0.3420 acc 0.8700 | test acc 0.8780 aurc 0.0393 | 10 ep, 66s | sigma 0.5886
+2026-12-02 21:20:30 [tune] bayes h2048_kl1_lv-10 seed   1 | val nll 0.3239 acc 0.8910 | test acc 0.8960 aurc 0.0290 | 12 ep, 80s | sigma 0.7581
+2026-12-02 21:21:30 [tune] bayes h2048_kl1_lv-10 seed   2 | val nll 0.3249 acc 0.8810 | test acc 0.8920 aurc 0.0275 | 9 ep, 59s | sigma 0.4645
+2026-12-02 21:22:36 [tune] bayes h2048_kl1_lv-6 seed   0 | val nll 0.6370 acc 0.7080 | test acc 0.6570 aurc 0.2744 | 10 ep, 66s | sigma 0.8362
+2026-12-02 21:24:15 [tune] bayes h2048_kl1_lv-6 seed   1 | val nll 0.6470 acc 0.5880 | test acc 0.5400 aurc 0.3059 | 15 ep, 99s | sigma 0.9535
+2026-12-02 21:25:49 [tune] bayes h2048_kl1_lv-6 seed   2 | val nll 0.6176 acc 0.7010 | test acc 0.7080 aurc 0.2138 | 14 ep, 93s | sigma 0.9421
+2026-12-02 21:27:24 [tune] bayes h2048_kl0.1_lv-10 seed   0 | val nll 0.2367 acc 0.9060 | test acc 0.9160 aurc 0.0150 | 15 ep, 95s | sigma 0.3294
+2026-12-02 21:29:10 [tune] bayes h2048_kl0.1_lv-10 seed   1 | val nll 0.2134 acc 0.9260 | test acc 0.9170 aurc 0.0130 | 16 ep, 106s | sigma 0.3443
+2026-12-02 21:31:14 [tune] bayes h2048_kl0.1_lv-10 seed   2 | val nll 0.2110 acc 0.9340 | test acc 0.9330 aurc 0.0112 | 20 ep, 123s | sigma 0.4236
+2026-12-02 21:32:33 [tune] bayes h2048_kl0.1_lv-6 seed   0 | val nll 0.3887 acc 0.8670 | test acc 0.8660 aurc 0.0599 | 20 ep, 79s | sigma 0.4367
+2026-12-02 21:33:52 [tune] bayes h2048_kl0.1_lv-6 seed   1 | val nll 0.3911 acc 0.8460 | test acc 0.8520 aurc 0.0557 | 20 ep, 79s | sigma 0.4351
+2026-12-02 21:35:17 [tune] bayes h2048_kl0.1_lv-6 seed   2 | val nll 0.3672 acc 0.8590 | test acc 0.8780 aurc 0.0390 | 20 ep, 85s | sigma 0.4363
+2026-12-02 21:36:26 [tune] bayes h2048_kl0.01_lv-10 seed   0 | val nll 0.2014 acc 0.9310 | test acc 0.9240 aurc 0.0128 | 14 ep, 68s | sigma 0.0536
+2026-12-02 21:38:04 [tune] bayes h2048_kl0.01_lv-10 seed   1 | val nll 0.1787 acc 0.9400 | test acc 0.9280 aurc 0.0099 | 20 ep, 98s | sigma 0.0677
+2026-12-02 21:39:36 [tune] bayes h2048_kl0.01_lv-10 seed   2 | val nll 0.1806 acc 0.9360 | test acc 0.9310 aurc 0.0103 | 19 ep, 92s | sigma 0.0653
+2026-12-02 21:41:14 [tune] bayes h2048_kl0.01_lv-6 seed   0 | val nll 0.3533 acc 0.8740 | test acc 0.8760 aurc 0.0471 | 20 ep, 98s | sigma 0.0931
+2026-12-02 21:42:52 [tune] bayes h2048_kl0.01_lv-6 seed   1 | val nll 0.3562 acc 0.8600 | test acc 0.8790 aurc 0.0336 | 20 ep, 97s | sigma 0.0929
+2026-12-02 21:44:30 [tune] bayes h2048_kl0.01_lv-6 seed   2 | val nll 0.3302 acc 0.8730 | test acc 0.8800 aurc 0.0307 | 20 ep, 98s | sigma 0.0931
+2026-12-02 21:44:59 [tune] det   h3072_p0.1     seed   0 | val nll 0.1685 acc 0.9500 | test acc 0.9360 aurc 0.0090 | 18 ep, 30s
+2026-12-02 21:45:32 [tune] det   h3072_p0.1     seed   1 | val nll 0.1676 acc 0.9490 | test acc 0.9470 aurc 0.0075 | 20 ep, 33s
+2026-12-02 21:46:05 [tune] det   h3072_p0.1     seed   2 | val nll 0.1698 acc 0.9500 | test acc 0.9450 aurc 0.0084 | 19 ep, 33s
+2026-12-02 21:46:45 [tune] mcd   h3072_p0.1     seed   0 | val nll 0.1719 acc 0.9430 | test acc 0.9320 aurc 0.0093 | 18 ep, 40s
+2026-12-02 21:47:29 [tune] mcd   h3072_p0.1     seed   1 | val nll 0.1676 acc 0.9500 | test acc 0.9450 aurc 0.0076 | 20 ep, 43s
+2026-12-02 21:48:10 [tune] mcd   h3072_p0.1     seed   2 | val nll 0.1706 acc 0.9460 | test acc 0.9390 aurc 0.0084 | 19 ep, 41s
+2026-12-02 21:48:41 [tune] mcd   h3072_p0.3     seed   0 | val nll 0.1953 acc 0.9370 | test acc 0.9280 aurc 0.0122 | 14 ep, 31s
+2026-12-02 21:49:18 [tune] mcd   h3072_p0.3     seed   1 | val nll 0.1801 acc 0.9390 | test acc 0.9330 aurc 0.0101 | 17 ep, 37s
+2026-12-02 21:50:00 [tune] mcd   h3072_p0.3     seed   2 | val nll 0.1771 acc 0.9440 | test acc 0.9350 aurc 0.0096 | 19 ep, 41s
+2026-12-02 21:50:56 [tune] bayes h3072_kl1_lv-10 seed   0 | val nll 0.3034 acc 0.8940 | test acc 0.8920 aurc 0.0256 | 9 ep, 56s | sigma 0.4768
+2026-12-02 21:52:05 [tune] bayes h3072_kl1_lv-10 seed   1 | val nll 0.3481 acc 0.8720 | test acc 0.8940 aurc 0.0262 | 11 ep, 69s | sigma 0.7084
+2026-12-02 21:53:13 [tune] bayes h3072_kl1_lv-10 seed   2 | val nll 0.3141 acc 0.9010 | test acc 0.8480 aurc 0.0415 | 11 ep, 68s | sigma 0.7123
+2026-12-02 21:54:28 [tune] bayes h3072_kl1_lv-6 seed   0 | val nll 0.6310 acc 0.6920 | test acc 0.6610 aurc 0.2873 | 12 ep, 75s | sigma 0.8879
+2026-12-02 21:55:37 [tune] bayes h3072_kl1_lv-6 seed   1 | val nll 0.6604 acc 0.5580 | test acc 0.7110 aurc 0.2647 | 11 ep, 69s | sigma 0.8537
+2026-12-02 21:56:09 [tune] bayes h3072_kl1_lv-6 seed   2 | val nll 0.6756 acc 0.5400 | test acc 0.5020 aurc 0.4510 | 5 ep, 31s | sigma 0.4190
+2026-12-02 21:57:42 [tune] bayes h3072_kl0.1_lv-10 seed   0 | val nll 0.2406 acc 0.9060 | test acc 0.9020 aurc 0.0225 | 15 ep, 93s | sigma 0.3886
+2026-12-02 21:59:22 [tune] bayes h3072_kl0.1_lv-10 seed   1 | val nll 0.2234 acc 0.9220 | test acc 0.9240 aurc 0.0128 | 16 ep, 99s | sigma 0.4138
+2026-12-02 22:00:30 [tune] bayes h3072_kl0.1_lv-10 seed   2 | val nll 0.2301 acc 0.9180 | test acc 0.9030 aurc 0.0193 | 11 ep, 69s | sigma 0.2800
+2026-12-02 22:02:35 [tune] bayes h3072_kl0.1_lv-6 seed   0 | val nll 0.3715 acc 0.8580 | test acc 0.8590 aurc 0.0483 | 20 ep, 125s | sigma 0.4220
+2026-12-02 22:04:40 [tune] bayes h3072_kl0.1_lv-6 seed   1 | val nll 0.3755 acc 0.8590 | test acc 0.8740 aurc 0.0436 | 20 ep, 124s | sigma 0.4215
+2026-12-02 22:06:45 [tune] bayes h3072_kl0.1_lv-6 seed   2 | val nll 0.3779 acc 0.8570 | test acc 0.8180 aurc 0.0711 | 20 ep, 124s | sigma 0.4240
+2026-12-02 22:08:06 [tune] bayes h3072_kl0.01_lv-10 seed   0 | val nll 0.1979 acc 0.9300 | test acc 0.9270 aurc 0.0120 | 13 ep, 81s | sigma 0.0607
+2026-12-02 22:10:11 [tune] bayes h3072_kl0.01_lv-10 seed   1 | val nll 0.1696 acc 0.9460 | test acc 0.9450 aurc 0.0081 | 20 ep, 125s | sigma 0.0827
+2026-12-02 22:11:19 [tune] bayes h3072_kl0.01_lv-10 seed   2 | val nll 0.2154 acc 0.9280 | test acc 0.9180 aurc 0.0145 | 11 ep, 69s | sigma 0.0544
+2026-12-02 22:13:24 [tune] bayes h3072_kl0.01_lv-6 seed   0 | val nll 0.3309 acc 0.8700 | test acc 0.8660 aurc 0.0400 | 20 ep, 125s | sigma 0.0914
+2026-12-02 22:15:29 [tune] bayes h3072_kl0.01_lv-6 seed   1 | val nll 0.3459 acc 0.8670 | test acc 0.8780 aurc 0.0327 | 20 ep, 125s | sigma 0.0914
+2026-12-02 22:17:34 [tune] bayes h3072_kl0.01_lv-6 seed   2 | val nll 0.3507 acc 0.8660 | test acc 0.8640 aurc 0.0389 | 20 ep, 125s | sigma 0.0916
+2026-12-02 22:17:34 
+WIDTH SWEEP (validation, best config per width):
+method     bayes       det       mcd
+width                               
+64      0.265900  0.274938  0.281851
+128     0.253835  0.242554  0.249308
+256     0.213794  0.217746  0.222760
+512     0.196047  0.201678  0.199885
+1024    0.200921  0.182938  0.186095
+2048    0.186895  0.182643  0.181518
+3072    0.194324  0.168670  0.170035
+2026-12-02 22:17:34 SELECTED: {"det": {"width": 3072, "p": 0.1}, "mcd": {"width": 3072, "p": 0.1}, "bayes": {"width": 2048, "kl_scale": 0.01, "init_logvar": -10.0}}
+2026-12-02 22:18:18 [final] det   h3072_p0.1     seed 100 | val nll 0.1605 acc 0.9430 | test acc 0.9410 aurc 0.0079 | 20 ep, 44s
+2026-12-02 22:19:02 [final] det   h3072_p0.1     seed 101 | val nll 0.1684 acc 0.9480 | test acc 0.9400 aurc 0.0083 | 20 ep, 44s
+2026-12-02 22:19:46 [final] det   h3072_p0.1     seed 102 | val nll 0.1607 acc 0.9510 | test acc 0.9390 aurc 0.0080 | 20 ep, 44s
+2026-12-02 22:20:30 [final] det   h3072_p0.1     seed 103 | val nll 0.1622 acc 0.9500 | test acc 0.9410 aurc 0.0075 | 20 ep, 44s
+2026-12-02 22:21:05 [final] det   h3072_p0.1     seed 104 | val nll 0.1748 acc 0.9490 | test acc 0.9400 aurc 0.0093 | 16 ep, 35s
+2026-12-02 22:21:42 [final] det   h3072_p0.1     seed 105 | val nll 0.1802 acc 0.9360 | test acc 0.9280 aurc 0.0107 | 17 ep, 37s
+2026-12-02 22:22:26 [final] det   h3072_p0.1     seed 106 | val nll 0.1615 acc 0.9490 | test acc 0.9380 aurc 0.0077 | 20 ep, 44s
+2026-12-02 22:23:10 [final] det   h3072_p0.1     seed 107 | val nll 0.1647 acc 0.9500 | test acc 0.9440 aurc 0.0079 | 20 ep, 43s
+2026-12-02 22:23:53 [final] det   h3072_p0.1     seed 108 | val nll 0.1645 acc 0.9490 | test acc 0.9430 aurc 0.0074 | 20 ep, 43s
+2026-12-02 22:24:37 [final] det   h3072_p0.1     seed 109 | val nll 0.1656 acc 0.9460 | test acc 0.9440 aurc 0.0077 | 20 ep, 44s
+2026-12-02 22:25:21 [final] det   h3072_p0.1     seed 110 | val nll 0.1715 acc 0.9480 | test acc 0.9430 aurc 0.0084 | 20 ep, 44s
+2026-12-02 22:26:01 [final] det   h3072_p0.1     seed 111 | val nll 0.1721 acc 0.9440 | test acc 0.9340 aurc 0.0094 | 18 ep, 39s
+2026-12-02 22:26:44 [final] det   h3072_p0.1     seed 112 | val nll 0.1632 acc 0.9440 | test acc 0.9410 aurc 0.0079 | 20 ep, 43s
+2026-12-02 22:27:02 [final] det   h3072_p0.1     seed 113 | val nll 0.2454 acc 0.9170 | test acc 0.9020 aurc 0.0197 | 8 ep, 17s
+2026-12-02 22:27:46 [final] det   h3072_p0.1     seed 114 | val nll 0.1684 acc 0.9390 | test acc 0.9330 aurc 0.0093 | 20 ep, 44s
+2026-12-02 22:28:29 [final] mcd   h3072_p0.1     seed 100 | val nll 0.1672 acc 0.9350 | test acc 0.9320 aurc 0.0088 | 20 ep, 44s
+2026-12-02 22:29:09 [final] mcd   h3072_p0.1     seed 101 | val nll 0.1730 acc 0.9440 | test acc 0.9380 aurc 0.0084 | 18 ep, 39s
+2026-12-02 22:29:53 [final] mcd   h3072_p0.1     seed 102 | val nll 0.1623 acc 0.9500 | test acc 0.9400 aurc 0.0084 | 20 ep, 44s
+2026-12-02 22:30:37 [final] mcd   h3072_p0.1     seed 103 | val nll 0.1645 acc 0.9540 | test acc 0.9450 aurc 0.0073 | 20 ep, 44s
+2026-12-02 22:31:06 [final] mcd   h3072_p0.1     seed 104 | val nll 0.1759 acc 0.9480 | test acc 0.9390 aurc 0.0094 | 16 ep, 29s
+2026-12-02 22:32:06 [final] bayes h2048_kl0.01_lv-10 seed 100 | val nll 0.1937 acc 0.9370 | test acc 0.9320 aurc 0.0112 | 15 ep, 59s | sigma 0.0555
+2026-12-02 22:33:25 [final] bayes h2048_kl0.01_lv-10 seed 101 | val nll 0.1729 acc 0.9490 | test acc 0.9390 aurc 0.0086 | 20 ep, 79s | sigma 0.0677
+2026-12-02 22:34:44 [final] bayes h2048_kl0.01_lv-10 seed 102 | val nll 0.1686 acc 0.9470 | test acc 0.9360 aurc 0.0091 | 20 ep, 79s | sigma 0.0674
+2026-12-02 22:36:03 [final] bayes h2048_kl0.01_lv-10 seed 103 | val nll 0.1712 acc 0.9460 | test acc 0.9410 aurc 0.0083 | 20 ep, 79s | sigma 0.0673
+2026-12-02 22:37:22 [final] bayes h2048_kl0.01_lv-10 seed 104 | val nll 0.1766 acc 0.9410 | test acc 0.9380 aurc 0.0096 | 20 ep, 79s | sigma 0.0678
+2026-12-02 22:37:25 
+FINAL TEST RESULTS (mean ± std over seeds / ensembles):
+method             acc              f1             nll             ece            aurc       acc_rej20       err_auroc    safety_ratio
+   det 0.9402 ± 0.0008 0.9397 ± 0.0011 0.1515 ± 0.0074 0.0225 ± 0.0057 0.0082 ± 0.0007 0.9890 ± 0.0027 0.9089 ± 0.0098 5.0037 ± 0.5296
+det_ts 0.9402 ± 0.0008 0.9397 ± 0.0011 0.1503 ± 0.0066 0.0192 ± 0.0049 0.0082 ± 0.0007 0.9890 ± 0.0027 0.9089 ± 0.0098 5.2655 ± 0.4756
+   mcd 0.9388 ± 0.0047 0.9387 ± 0.0039 0.1541 ± 0.0068 0.0250 ± 0.0071 0.0085 ± 0.0007 0.9877 ± 0.0029 0.9080 ± 0.0101 6.1811 ± 0.9621
+   ens 0.9403 ± 0.0015 0.9402 ± 0.0013 0.1544 ± 0.0096 0.0293 ± 0.0024 0.0115 ± 0.0036 0.9804 ± 0.0080 0.8652 ± 0.0397 4.2821 ± 1.3386
+ bayes 0.9372 ± 0.0034 0.9368 ± 0.0034 0.1639 ± 0.0110 0.0274 ± 0.0019 0.0094 ± 0.0011 0.9860 ± 0.0032 0.8995 ± 0.0079 5.1926 ± 0.4772
+2026-12-02 22:37:25 All outputs written to runs\summ\roberta-base
